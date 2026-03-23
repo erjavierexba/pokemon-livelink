@@ -1,0 +1,121 @@
+{
+  "Hero": {
+    "intro": "This application is a technical assessment for <bold>LiveLink</bold>. It demonstrates the integration of the <italic>PokéAPI v2</italic> within a modern <underline>Single Page Application</underline> built with React. The goal is to showcase clean architecture, reusable components, and a consistent design system. Developed by <bold>Francisco Javier Expósito Bautista</bold>.",
+    "tittle": "A modern PokéAPI SPA built for LiveLink"
+  },
+  "PokemonList": {
+    "title": "Pokémon list",
+    "loading": "Loading Pokémon...",
+    "empty": "No Pokémon found.",
+    "error": "Error loading Pokémon: {{message}}",
+    "unknownError": "Unknown error",
+    "previous": "Previous",
+    "next": "Next",
+    "pageIndicator": "Page {{current}} of {{total}}",
+    "cardId": "#{{id}}",
+    "imageAlt": "{{name}} artwork"
+  },
+  "Header": {
+    "pokemon": "Pokémon",
+    "types": "Types",
+    "skills": "Abilities",
+    "settings": "Settings"
+  },
+  "PokemonDetail": {
+    "loading": "Loading Pokémon...",
+    "error": "Could not load the Pokémon: {{message}}",
+    "unknownError": "Unknown error",
+    "invalidId": "The Pokémon identifier is not valid.",
+    "cardId": "No. {{id}}",
+
+    "types": "Types",
+    "abilities": "Abilities",
+    "stats": "Base stats",
+    "cry": "Cry",
+
+    "noCry": "This Pokémon has no available cry.",
+    "audioNotSupported": "Your browser does not support audio.",
+
+    "imageAlt": "{{name}} official artwork",
+
+    "stat": {
+      "hp": "HP",
+      "attack": "Attack",
+      "defense": "Defense",
+      "special-attack": "Special Attack",
+      "special-defense": "Special Defense",
+      "speed": "Speed"
+    }
+  },
+  "PokemonTypes": {
+    "title": "Pokémon by type",
+    "subtitle": "Select a type to discover all matching Pokémon.",
+    "selectLabel": "Choose a type",
+    "loading": "Loading Pokémon...",
+    "empty": "No Pokémon were found for this type.",
+    "error": "Could not load the Pokémon list: {{message}}",
+    "selectPlaceholder": "Select a type",
+    "initialState": "Choose a type to load its Pokémon.",
+    "unknownError": "Unknown error",
+    "resultCount": "{{count}} Pokémon found for type {{type}}",
+    "type": {
+      "normal": "Normal",
+      "fire": "Fire",
+      "water": "Water",
+      "electric": "Electric",
+      "grass": "Grass",
+      "ice": "Ice",
+      "fighting": "Fighting",
+      "poison": "Poison",
+      "ground": "Ground",
+      "flying": "Flying",
+      "psychic": "Psychic",
+      "bug": "Bug",
+      "rock": "Rock",
+      "ghost": "Ghost",
+      "dragon": "Dragon",
+      "dark": "Dark",
+      "steel": "Steel",
+      "fairy": "Fairy"
+    }
+  },
+   "PokemonSkills": {
+    "title": "Pokémon skills",
+    "subtitle": "Browse the list of skills and inspect their details.",
+    "listTitle": "Skills list",
+    "detailTitle": "Skill detail",
+    "selectSkill": "Select a skill to see its details.",
+    "noDescription": "No description available.",
+    "loading": "Loading skills...",
+    "empty": "No skills were found.",
+    "error": "Could not load the skills list: {{message}}",
+    "unknownError": "Unknown error",
+    "previous": "Previous",
+    "next": "Next",
+    "pageIndicator": "Page {{current}} of {{total}}",
+    "skillId": "ID: {{id}}"
+  },
+  "Settings": {
+    "title": "Settings",
+    "subtitle": "Customize the application theme and language.",
+    "preferences": "Preferences",
+    "theme": {
+      "label": "Theme",
+      "light": "Light theme",
+      "dark": "Dark theme"
+    },
+    "language": {
+      "label": "Language",
+      "english": "English",
+      "spanish": "Spanish"
+    }
+  },
+    "PokemonStats": {
+      "hp": "HP",
+      "attack": "Attack",
+      "defense": "Defense",
+      "special-attack": "Special Attack",
+      "special-defense": "Special Defense",
+      "speed": "Speed"
+    }
+}

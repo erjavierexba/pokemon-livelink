@@ -1,0 +1,121 @@
+{
+  "Hero": {
+    "intro": "Esta aplicación es una prueba técnica para <bold>LiveLink</bold>. Demuestra la integración de la <italic>PokéAPI v2</italic> dentro de una moderna <underline>Single Page Application</underline> desarrollada con React. El objetivo es mostrar una arquitectura limpia, componentes reutilizables y un sistema de diseño consistente. Desarrollado por <bold>Francisco Javier Expósito Bautista</bold>.",
+    "tittle": "Una SPA moderna de PokéAPI creada para LiveLink"
+  },
+  "PokemonList": {
+    "title": "Lista de Pokémon",
+    "loading": "Cargando Pokémon...",
+    "empty": "No se han encontrado Pokémon.",
+    "error": "Error al cargar los Pokémon: {{message}}",
+    "unknownError": "Error desconocido",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "pageIndicator": "Página {{current}} de {{total}}",
+    "cardId": "#{{id}}",
+    "imageAlt": "Imagen de {{name}}"
+  },
+  "Header": {
+    "pokemon": "Pokémon",
+    "types": "Tipos",
+    "skills": "Habilidades",
+    "settings": "Configuración"
+  },
+  "PokemonDetail": {
+    "loading": "Cargando Pokémon...",
+    "error": "No se ha podido cargar el Pokémon: {{message}}",
+    "unknownError": "Error desconocido",
+    "invalidId": "El identificador del Pokémon no es válido.",
+    "cardId": "N.º {{id}}",
+
+    "types": "Tipos",
+    "abilities": "Habilidades",
+    "stats": "Estadísticas base",
+    "cry": "Sonido",
+
+    "noCry": "Este Pokémon no tiene sonido disponible.",
+    "audioNotSupported": "Tu navegador no soporta audio.",
+
+    "imageAlt": "Imagen oficial de {{name}}",
+
+    "stat": {
+      "hp": "PS",
+      "attack": "Ataque",
+      "defense": "Defensa",
+      "special-attack": "Ataque Especial",
+      "special-defense": "Defensa Especial",
+      "speed": "Velocidad"
+    }
+  },
+  "PokemonTypes": {
+    "title": "Pokémon por tipo",
+    "subtitle": "Selecciona un tipo para descubrir todos los Pokémon correspondientes.",
+    "selectLabel": "Elige un tipo",
+    "loading": "Cargando Pokémon...",
+    "empty": "No se han encontrado Pokémon para este tipo.",
+    "error": "No se ha podido cargar la lista de Pokémon: {{message}}",
+    "selectPlaceholder": "Selecciona un tipo",
+    "initialState": "Elige un tipo para cargar sus Pokémon.",
+    "unknownError": "Error desconocido",
+    "resultCount": "{{count}} Pokémon encontrados para el tipo {{type}}",
+    "type": {
+      "normal": "Normal",
+      "fire": "Fuego",
+      "water": "Agua",
+      "electric": "Eléctrico",
+      "grass": "Planta",
+      "ice": "Hielo",
+      "fighting": "Lucha",
+      "poison": "Veneno",
+      "ground": "Tierra",
+      "flying": "Volador",
+      "psychic": "Psíquico",
+      "bug": "Bicho",
+      "rock": "Roca",
+      "ghost": "Fantasma",
+      "dragon": "Dragón",
+      "dark": "Siniestro",
+      "steel": "Acero",
+      "fairy": "Hada"
+    }
+  },
+  "PokemonSkills": {
+    "title": "Habilidades Pokémon",
+    "subtitle": "Explora la lista de habilidades y consulta sus detalles.",
+    "listTitle": "Lista de habilidades",
+    "detailTitle": "Detalle de la habilidad",
+    "selectSkill": "Selecciona una habilidad para ver sus detalles.",
+    "noDescription": "No hay descripción disponible.",
+    "loading": "Cargando habilidades...",
+    "empty": "No se han encontrado habilidades.",
+    "error": "No se ha podido cargar la lista de habilidades: {{message}}",
+    "unknownError": "Error desconocido",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "pageIndicator": "Página {{current}} de {{total}}",
+    "skillId": "ID: {{id}}"
+  },
+  "Settings": {
+    "title": "Configuración",
+    "subtitle": "Personaliza el tema y el idioma de la aplicación.",
+    "preferences": "Preferencias",
+    "theme": {
+      "label": "Tema",
+      "light": "Tema claro",
+      "dark": "Tema oscuro"
+    },
+    "language": {
+      "label": "Idioma",
+      "english": "Inglés",
+      "spanish": "Español"
+    }
+  },
+    "PokemonStats": {
+      "hp": "PS",
+      "attack": "Ataque",
+      "defense": "Defensa",
+      "special-attack": "Ataque especial",
+      "special-defense": "Defensa especial",
+      "speed": "Velocidad"
+    }
+}

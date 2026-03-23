@@ -1,0 +1,45 @@
+.pokemon-skill-detail {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  min-height: 220px;
+}
+
+.pokemon-skill-detail__title {
+  margin: 0 0 16px;
+}
+
+.pokemon-skill-detail__empty {
+  margin: 0;
+  opacity: 0.7;
+}
+
+.pokemon-skill-detail__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pokemon-skill-detail__header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pokemon-skill-detail__name,
+.pokemon-skill-detail__id,
+.pokemon-skill-detail__description {
+  margin: 0;
+}
+
+.pokemon-skill-detail__description-box {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.pokemon-skill-detail__description {
+  line-height: 1.6;
+}

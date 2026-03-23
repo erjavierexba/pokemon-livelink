@@ -1,0 +1,25 @@
+.app-link {
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.app-link:hover {
+  opacity: 0.9;
+}
+
+.app-link--active {
+  position: relative;
+}
+.app-link--active .app-text {
+  color: var(--accent);
+}
+.app-link--active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -0.35rem;
+  width: 100%;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--accent);
+}

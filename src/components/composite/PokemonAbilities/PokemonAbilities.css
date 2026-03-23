@@ -1,0 +1,56 @@
+.pokemon-abilities {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.pokemon-abilities__title {
+  margin: 0 0 16px;
+}
+
+.pokemon-abilities__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pokemon-abilities__item {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 14px 16px;
+}
+
+.pokemon-abilities__item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.pokemon-abilities__name {
+  margin: 0;
+  text-transform: capitalize;
+  color: var(--text-h);
+}
+
+.pokemon-abilities__description {
+  margin: 0;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .pokemon-abilities {
+    padding: 16px;
+  }
+
+  .pokemon-abilities__item {
+    padding: 12px 14px;
+  }
+}

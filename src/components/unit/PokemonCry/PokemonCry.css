@@ -1,0 +1,19 @@
+.pokemon-cry {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+ 
+.pokemon-cry__audio {
+  width: 100%;
+}
+
+.pokemon-cry__empty {
+  margin: 0;
+  opacity: 0.7;
+}

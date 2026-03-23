@@ -1,0 +1,22 @@
+.app-title {
+  margin: 0;
+  text-align: center;
+  position: relative;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+ 
+.app-title::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 4px;
+  margin: 10px auto 0;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--primary),
+    transparent
+  );
+}

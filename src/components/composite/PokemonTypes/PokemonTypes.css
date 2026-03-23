@@ -1,0 +1,44 @@
+.pokemon-types {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pokemon-types__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pokemon-types__badge {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  border: 2px solid white;
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.pokemon-types__badge--normal { background: #e5e7eb; color: #374151; }
+.pokemon-types__badge--fire { background: #fed7aa; color: #9a3412; }
+.pokemon-types__badge--water { background: #bfdbfe; color: #1d4ed8; }
+.pokemon-types__badge--electric { background: #fef08a; color: #854d0e; }
+.pokemon-types__badge--grass { background: #bbf7d0; color: #166534; }
+.pokemon-types__badge--ice { background: #cffafe; color: #155e75; }
+.pokemon-types__badge--fighting { background: #fecaca; color: #991b1b; }
+.pokemon-types__badge--poison { background: #e9d5ff; color: #7e22ce; }
+.pokemon-types__badge--ground { background: #fde68a; color: #92400e; }
+.pokemon-types__badge--flying { background: #ddd6fe; color: #5b21b6; }
+.pokemon-types__badge--psychic { background: #fbcfe8; color: #9d174d; }
+.pokemon-types__badge--bug { background: #d9f99d; color: #4d7c0f; }
+.pokemon-types__badge--rock { background: #e7e5e4; color: #57534e; }
+.pokemon-types__badge--ghost { background: #ddd6fe; color: #6d28d9; }
+.pokemon-types__badge--dragon { background: #c7d2fe; color: #3730a3; }
+.pokemon-types__badge--dark { background: #d6d3d1; color: #292524; }
+.pokemon-types__badge--steel { background: #e5e7eb; color: #475569; }
+.pokemon-types__badge--fairy { background: #fbcfe8; color: #be185d; }

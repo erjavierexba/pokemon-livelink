@@ -1,0 +1,66 @@
+.pokemon-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--size) * 0.04);
+}
+
+/* POSITION */
+
+.pokemon-wrapper.right {
+  flex-direction: row;
+}
+
+.pokemon-wrapper.left {
+  flex-direction: row-reverse;
+}
+
+.pokemon-wrapper.top {
+  flex-direction: column-reverse;
+}
+
+.pokemon-wrapper.bottom {
+  flex-direction: column;
+}
+
+/* LOGO */
+
+.pokemon-logo {
+  position: relative;
+  width: var(--size);
+}
+
+.pokemon-base {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pokemon-front {
+  position: absolute;
+  top: calc(var(--size) * 0.12);
+  left: calc(var(--size) * 0.173);
+  height: calc(var(--size) * 0.6);
+  width: auto;
+
+  animation: spin var(--velocity) linear infinite;
+  transform-origin: center;
+  pointer-events: none;
+}
+
+/* TITLE */
+
+.pokemon-title {
+  height: calc(var(--size) * 0.7);
+  width: auto;
+}
+
+/* ANIMATION */
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

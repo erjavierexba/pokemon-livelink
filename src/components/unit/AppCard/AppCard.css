@@ -1,0 +1,21 @@
+.app-card {
+  border-radius: 12px;
+  padding: 1rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow);
+
+  transition: all 0.2s ease;
+}
+
+/* VARIANTS */
+
+.app-card--primary {
+  background: var(--card-bg-primary);
+  color: var(--color-text);
+}
+
+.app-card--secondary {
+  background: var(--card-bg-secondary);
+  color: var(--color-text);
+}
