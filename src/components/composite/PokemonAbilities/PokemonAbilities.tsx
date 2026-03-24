@@ -1,8 +1,8 @@
 import { useTranslation } from "react-i18next";
 import AppHeader from "../../unit/TextComponents/AppHeader";
 import AppText from "../../unit/TextComponents/AppText";
-import "./PokemonAbilities.css";
-import type { LocalizedPokemonAbility } from "../../../resources/services/pokemonService";
+import "./PokemonAbilities.css"; 
+import type { LocalizedPokemonAbility } from "../../../resources/types/pokemonTypes";
 
 type PokemonAbilitiesProps = {
   abilities: LocalizedPokemonAbility[];

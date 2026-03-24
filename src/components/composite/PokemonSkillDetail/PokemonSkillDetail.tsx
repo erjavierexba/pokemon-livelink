@@ -1,8 +1,8 @@
 import { useTranslation } from "react-i18next";
 import AppHeader from "../../unit/TextComponents/AppHeader";
-import AppText from "../../unit/TextComponents/AppText";
-import type { LocalizedPokemonSkillItem } from "../../../resources/services/pokemonService";
+import AppText from "../../unit/TextComponents/AppText"; 
 import "./PokemonSkillDetail.css";
+import type { LocalizedPokemonSkillItem } from "../../../resources/types/pokemonTypes";
 
 type PokemonSkillDetailProps = {
   skill: LocalizedPokemonSkillItem | null;

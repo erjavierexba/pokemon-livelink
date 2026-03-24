@@ -41,7 +41,7 @@ function HeaderMobile({ onSettingsClick }: HeaderMobileProps) {
         </div>
 
         <nav className="drawer__nav">
-          <AppLink to="/" onClick={close}>
+          <AppLink to="/pokemon-list" onClick={close}>
             Pokemon
           </AppLink>
 
