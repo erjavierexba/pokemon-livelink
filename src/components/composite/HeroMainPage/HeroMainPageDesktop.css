@@ -83,9 +83,8 @@
   position: absolute;
   inset: 0;
   z-index: 4;
-  pointer-events: none;
-  overflow-x: visible;
-  overflow-y: hidden;
+  pointer-events: none; 
+  overflow: hidden;
 }
 
 .hero-main-page-desktop__visual::before {
@@ -107,7 +106,7 @@
 .hero-main-page-desktop__lucario {
   position: absolute;
   z-index: 5;
-  right: 0%;
+  right: -4%;
   bottom: -20%;
   width: min(58rem, 75vw);
   height: auto;
@@ -150,12 +149,12 @@
     opacity: 1;
   }
 }
-@media (max-width: 1440px) {
+@media (max-width: 1540px) {
   
   .hero-main-page-desktop__lucario {
     position: absolute;
+    right: -10%;
     z-index: 5;
-    right: -9%;
     bottom: -20%;
     width: min(48rem, 60vw);
   }
