@@ -1,75 +1,138 @@
-# React + TypeScript + Vite
+# 🧩 Pokémon React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend technical exercise built with React consuming the public PokéAPI.
 
-Currently, two official plugins are available:
+## 🚀 Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project is a Single Page Application (SPA) that allows users to explore Pokémon data including:
 
-## React Compiler
+- Pokémon list and detail view
+- Types and filtered Pokémon
+- Abilities and their details
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+The application follows modern frontend practices with a clean architecture, reusable components, and proper state management.
 
-Note: This will impact Vite dev & build performances.
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Core requirements (exercise)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- Pokémon list with:
+  - Image
+  - Name
+  - Types
+- Pokémon detail page:
+  - Image
+  - Name
+  - Types
+  - Abilities
+  - Stats
+- Types section with filtered Pokémon
+- Abilities section with detail view
+- SPA navigation
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🧠 Improvements added (extra mile)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### 🔊 Pokémon Cry
+- Each Pokémon detail includes its original cry audio
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 🌍 Internationalization (i18n)
+- Multi-language support using react-i18next
+- Supported languages:
+  - English
+  - Spanish
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 🎨 Theme System
+- Light and Dark mode
+- Persisted in localStorage
+
+### 📱 Responsive Design
+- Mobile-first approach
+- Adaptive layouts
+
+---
+
+## 🏗️ Architecture
+
+src/
+ ├── components/
+ ├── resources/
+ ├── pages/
+ └── routes/
+
+- Separation between UI, services and helpers
+- Strong typing with TypeScript
+
+---
+
+## 📡 Data Management
+
+- API consumption via service layer
+- Data transformation via helpers
+
+---
+
+## 🧪 Testing
+
+Tools:
+- Vitest
+- React Testing Library
+
+Tested:
+- Rendering
+- User interactions
+- Conditional UI
+- Accessibility
+
+---
+
+## 📝 Code Documentation
+
+JSDoc is used to document:
+
+- Services
+- Helpers
+- Data transformations
+
+Includes:
+- Params
+- Returns
+- Step-by-step explanations
+
+---
+
+
+## 📦 Installation
+
+1. Install dependencies:
+   npm install
+
+2. Run project:
+   npm run dev
+
+---
+
+## 🌐 Deployment
+
+The app can be deployed using:
+
+- Vercel
+- Netlify
+
+---
+
+## 📌 Notes
+
+This project was built as a frontend technical exercise demonstrating:
+
+- Clean architecture
+- API integration
+- UI/UX improvements
+- Testing practices
+
+
+
+Created by Francisco Javier Expósito Bautista.
