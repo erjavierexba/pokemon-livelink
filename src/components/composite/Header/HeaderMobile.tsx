@@ -3,14 +3,13 @@ import "./HeaderMobile.css";
 import PokemonLogo from "../../unit/PokemonLogo/PokemonLogo";
 import AppLink from "../../unit/TextComponents/AppLink";
 import AppText from "../../unit/TextComponents/AppText";
+import { useTranslation } from "react-i18next";
 
-type HeaderMobileProps = {
-  onSettingsClick?: () => void;
-};
 
-function HeaderMobile({ onSettingsClick }: HeaderMobileProps) {
+function HeaderMobile() {
   const [isOpen, setIsOpen] = useState(false);
 
+  const { t } = useTranslation();
   const toggle = () => setIsOpen((prev) => !prev);
   const close = () => setIsOpen(false);
 
@@ -42,25 +41,20 @@ function HeaderMobile({ onSettingsClick }: HeaderMobileProps) {
 
         <nav className="drawer__nav">
           <AppLink to="/pokemon-list" onClick={close}>
-            Pokemon
+            {t("Header.pokemon")}
           </AppLink>
 
           <AppLink to="/types" onClick={close}>
-            Tipos
+            {t("Header.types")}
           </AppLink>
 
           <AppLink to="/skills" onClick={close}>
-            Habilidades
+            {t("Header.skills")}
           </AppLink>
 
-          <button
-            onClick={() => {
-              close();
-              onSettingsClick?.();
-            }}
-          >
-            Configuración
-          </button>
+          <AppLink to="/settings" onClick={close}> 
+              {t("Header.settings")}
+          </AppLink>
         </nav>
       </aside>
     </>
